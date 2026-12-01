@@ -1,0 +1,22 @@
+*{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#container{
+    display: grid;
+    justify-content: center;
+    justify-items: center;
+    background-color: rgb(132, 168, 169);
+    margin-left: 15%;
+    margin-right: 15%;
+    border-radius: 3px;
+    padding-bottom: 10px;
+}
+
+#title{
+    font-weight: bold;
+    background-color: rgb(73, 154, 157);
+    border-radius: 5px;
+    padding: 1em;
+}
+

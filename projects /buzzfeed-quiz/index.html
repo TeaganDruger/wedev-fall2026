@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buzzfeed Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div id="container">
+        <h2 id="title">Find your DREAM vacation with just 8 questions!</h2>
+        <!-- Radio buttons for programmingLanguage -->
+        <p>What type of hike would you prefer?</p>
+
+        <input type="radio" id="natureWalk" name="hikeType"> <!--the name groups them together as 1 question  -->
+        <label for="natureWalk">A nature walk</label><br>
+
+        <input type="radio" id="climbing" name="hikeType">
+        <label for="climbing">Mountain climbing</label><br>
+    
+        <input type="radio" id="paraglide" name="hikeType">
+        <label for="paraglide">Hike up, paraglide down</label><br>
+
+        <input type="radio" id="medium-level" name="hikeType">
+        <label for="medium-level">Some medium-level hike</label><br>
+
+        <br><br>
+
+        <p>What do you find more fascinating?</p>
+        
+        <div class="card">
+            <img src="https://www.sciencefriday.com/wp-content/uploads/2016/06/flamboyant-3_Monterey-Bay-Aquarium.jpg" width="300px">
+            <input type="radio" id="microscopic" name="preference">
+            <label for="microscopic">Microscopic life</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://images.squarespace-cdn.com/content/v1/66b1166b0d286f0a38d87523/eb827754-dd31-4223-b1ab-286ac7dccee7/GD190820-2+%28male+juvenile%29_LR.jpg" width="300px">
+            <input type="radio" id="macroscopic" name="preference">
+            <label for="macroscopic">Macroscopic life</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://img.magnific.com/free-photo/beautiful-shot-natural-scenery-autumn_181624-25934.jpg?semt=ais_hybrid&w=740&q=80" width="300px">
+            <input type="radio" id="scenery" name="preference">
+            <label for="scenery">Scenery</label><br>
+        </div>
+
+         <div class="card">
+            <img src="https://www.itstactical.com/wp-content/uploads/2013/07/night-sky-jeff-m-1024.png" width="300px">
+            <input type="radio" id="universe" name="preference">
+            <label for="universe">The stars & universe</label><br>
+        </div>
+
+        <br><br>
+
+        <p>You get a random day off, do you:</p>
+        
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvdNr2NXYbNvpLhJfA7TxVFcVVxmWteZkNPcMfk7Cfbg&s=10" width="300px">
+            <input type="radio" id="sleep" name="dayOff">
+            <label for="sleep">Sleep in</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://www.raptitude.com/wp-content/uploads/2019/07/dawid-zawila-lH4kUMxY6Y8-unsplash-500.jpg" width="300px">
+            <input type="radio" id="friend" name="dayOff">
+            <label for="friend">Hang out with friends</label><br>
+        </div>
+
+         <div class="card">
+            <img src="https://helios-i.mashable.com/imagery/articles/06fAUXoW80v8ioXpy7C8PMu/hero-image.fill.size_1200x1200.v1623389301.png" width="300px">
+            <input type="radio" id="videogame" name="dayOff">
+            <label for="videogame">Play video games</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://linkspaces.co.uk/wp-content/uploads/2024/05/gb-botanica-gym-link-spaces-slough.jpg" width="300px">
+            <input type="radio" id="gym" name="dayOff">
+            <label for="gym">Head to the gym</label><br>
+        </div>
+
+        <br><br>
+
+        <p>Which do you prefer?</p>
+        
+        <div class="card">
+            <img src="https://images.contentstack.io/v3/assets/bltba617d00249585dc/blt61ecb49ec5b9fb9b/69976da099cddc000822af62/Sunset-Sc-1440x1440.jpg" width="300px">
+            <input type="radio" id="beach" name="beachOrMountain">
+            <label for="beach">Beaches</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-VFRLkBimHU28Px1XqHZCA2cgMDB9XRvDD5P4rnHiJys7Afcl9mHjpZBP&s=10" width="300px">
+            <input type="radio" id="mountain" name="beachOrMountain">
+            <label for="mountain">Mountains</label><br>
+        </div>
+
+         <div class="card">
+            <img src="https://content.presspage.com/uploads/685/1920_nugalbeachnearmakarskavillage-2.jpg?10000" width="300px">
+            <input type="radio" id="both" name="beachOrMountain">
+            <label for="both">Both</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://mortonarb.org/app/uploads/2025/02/Prairie_Plant_Class_07-19-22_062_JW_Meadow-Lake-Header_1920x900-1920x900-c-default.jpg" width="300px">
+            <input type="radio" id="neither" name="beachOrMountain">
+            <label for="neither">Neither</label><br>
+        </div>
+
+        <br><br>
+
+        <p>Pick your ideal way to get around:</p>
+
+        <div class="card">
+            <img src="https://i.natgeofe.com/n/b557b188-a8be-4a0e-9a8f-08c7288ea25c/bigtrip_AWL_CA05051_ukHR.jpg" width="300px">
+            <input type="radio" id="car" name="transport">
+            <label for="car">Road trip!</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://www.peoplepoweredmovement.org/wp-content/uploads/2025/11/Benefits-of-Biking-Walking.jpg" width="300px">
+            <input type="radio" id="walk" name="transport">
+            <label for="walk">Walking everywhere & maybe a rental bike</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://www.dresseldivers.com/wp-content/uploads/dive-boats-3.jpg" width="300px">
+            <input type="radio" id="boat" name="transport">
+            <label for="boat">Boat or ferry</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_vord8IV-4bgLzYDfoPKILgoIq7dySlpxUEzbjTSmsdcXZIQuDtkcIjv8&s=10" width="300px">
+            <input type="radio" id="train" name="transport">
+            <label for="train">Train through the countryside</label><br>
+        </div>
+
+        <p>What's your biggest vacation pet peeve?</p>
+
+        <div class="card">
+            <img src="https://media.cnn.com/api/v1/images/stellar/prod/150630153852-great-wall-of-china-crowded.jpg?q=w_3000,h_2000,x_0,y_0,c_fill" width="300px">
+            <input type="radio" id="touristy" name="petPeeve">
+            <label for="touristy">Crowded tourist attractions</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://oxfordlearning.com/wp-content/uploads/2025/11/Boredom-Boosts-Learning.jpg" width="300px">
+            <input type="radio" id="boredom" name="petPeeve">
+            <label for="boredom">Having nothing to do</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://images.stockcake.com/public/e/2/4/e247386a-3305-4556-ac10-802c61a22096_large/sunrise-mountain-hike-stockcake.jpg" width="300px">
+            <input type="radio" id="wakingUp" name="petPeeve">
+            <label for="wakingUp">Waking up early</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://media.cntraveller.com/photos/611bee106ab96bf3ecf1f4ac/master/w_1024%2Cc_limit/p.192-193_photodaviddevleeschauwer%2Cremoteplacestostay%2Cgestalten2019-sept19-photo" width="300px">
+            <input type="radio" id="wifi" name="petPeeve">
+            <label for="wifi">Having no Wi-Fi</label><br>
+        </div>
+
+        <p>You have an extra $500 to spend on vacation. What do you do?</p>
+
+        <div class="card">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/53/ac/17/caption.jpg?w=300&h=300&s=1" width="300px">
+            <input type="radio" id="bookTrip" name="extraMoney">
+            <label for="bookTrip">Book an unforgettable excursion</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://www.visa.mq/dam/VCOM/regional/lac/SPA/Default/affluent/VHLC/marquee-visa-luxury-hotel-collection-640x640.jpg" width="300px">
+            <input type="radio" id="hotel" name="extraMoney">
+            <label for="hotel">Upgrade your hotel</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://www.byblos.com/wp-content/uploads/Restaurant-IL-Giardino_Hotel-Byblos_Saint-Tropez-%C2%A9Stephan-Julliard-7-1600x1000.jpg" width="300px">
+            <input type="radio" id="food" name="extraMoney">
+            <label for="food">Spend it on food and restaurants</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1NrBJZXGaApWUWOdwUrB3zzc5gGM3SDd-TcE7bNNZnPifdFXtAU5SAdFB&s=10" width="300px">
+            <input type="radio" id="anotherTrip" name="extraMoney">
+            <label for="anotherTrip">Save it for another trip</label><br>
+        </div>
+
+        <p>Pick a dinner:</p>
+
+        <div class="card">
+            <img src="https://www.emeraldcoastrentals.com/wp-content/uploads/2026/06/fresh-seafood-in-fort-walton-beach.jpg" width="300px">
+            <input type="radio" id="seafood" name="dinner">
+            <label for="seafood">Fresh seafood by the ocean</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/050/921/919/small/traditional-indonesian-angkringan-street-food-stall-with-assorted-grilled-skewers-vibrant-night-market-scene-perfect-for-capturing-the-essence-of-local-cuisine-and-culture-free-photo.jpeg" width="300px">
+            <input type="radio" id="street" name="dinner">
+            <label for="street">Street food from a local market</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvEWm2eMhYFBINT3A0kkVlixSU6l_G5CYtFCdC04RoDKZuRiuN0kh8egc&s=10" width="300px">
+            <input type="radio" id="fancy" name="dinner">
+            <label for="fancy">A fancy restaurant with a view</label><br>
+        </div>
+
+        <div class="card">
+            <img src="https://cookinathens.com/wp-content/uploads/2026/03/DSC1445.jpg" width="300px">
+            <input type="radio" id="homeCooked" name="dinner">
+            <label for="homeCooked">A home-cooked meal with local ingredients</label><br>
+        </div>
+
+        <br><br>
+
+        <button onclick="getResults()">Get Results!</button>
+
+        <div id="result"></div>
+
+
+    </div>
+</body>
+</html>
