@@ -6,7 +6,7 @@
     display: grid;
     justify-content: center;
     justify-items: center;
-    background-color: rgb(132, 168, 169);
+    background-color: rgb(162, 201, 202);
     margin-left: 15%;
     margin-right: 15%;
     border-radius: 3px;
@@ -15,12 +15,78 @@
 
 #title{
     font-weight: bold;
-    background-color: rgb(73, 154, 157);
+    background-color: rgb(101, 150, 152);
+    color:rgb(213, 222, 135);
     border-radius: 5px;
     padding: 1em;
+    padding-left: 160px;
+    padding-right: 160px;
+
 }
 
 #image{
     width: 600px;
+    height: auto;
+    margin: 5px;
+}
+
+.card{
+    display: grid;
+    margin: 10px;
+    justify-items: center;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    /* grid-template-rows: repeat(8, 1fr); */
+}
+
+.question{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows:  1fr 1fr;
+}
+
+img{
+    height: 200px;
+    width: 300px;
+}
+
+p{
+    font-size: larger;
+    font-weight: bolder;
+}
+
+#display{
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+button{
+    margin: 5px;
+    margin-bottom: 12px;
+    border-color: rgb(57, 102, 104);
+    background-color: rgb(57, 102, 104);
+    color: white;
+    font-size: 18px;
+    padding: 5px;
+}
+
+button:hover {
+  background-color: rgb(73, 154, 157); /* changes the color of the button on hover */
+}
+
+#header{
+    font-size: 30px;
+    font-weight: bolder;
+    display: grid;
+    justify-items: center;
+}
+
+#description, #result{
+    margin: 3px;
 }
 
